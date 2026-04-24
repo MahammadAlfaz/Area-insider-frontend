@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Base Styles */
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f9fafb;
+  color: #1f2937;
+}
+
+/* Leaflet Map Fix */
+/* Add this at the END of your index.css file */
+
+/* Fix Leaflet map rendering issues */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 1;
+}
+
+/* Remove default leaflet marker shadow artifacts */
+.custom-marker {
+  background: none !important;
+  border: none !important;
+}
+
+/* Ensure map tiles load fully */
+.leaflet-tile-pane {
+  will-change: transform;
+}
